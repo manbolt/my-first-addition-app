@@ -1,0 +1,7 @@
+# Xcode
+Build/
+DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
